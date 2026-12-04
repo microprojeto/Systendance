@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080B13">
+
+<title>Systendance | Sistema & Inovação</title>
+
+<meta name="description" content="Systendance — Empresa brasileira de tecnologia, proprietária do Koneat. Sistema & Inovação.">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #080B13;
+  color: #F5F7FC;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+}
+
+.container {
+  width: 90%;
+  max-width: 1050px;
+  margin: auto;
+}
+
+header {
+  padding: 25px 0;
+  border-bottom: 1px solid #202635;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.columns {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 32px;
+}
+
+.columns span {
+  display: block;
+  width: 10px;
+  height: 29px;
+  border-radius: 3px;
+  transform: skew(-15deg);
+  background: linear-gradient(180deg, #36B9FF, #1760E9);
+}
+
+.columns span:nth-child(2) {
+  height: 24px;
+  background: linear-gradient(180deg, #5879FF, #5939D8);
+}
+
+.brand {
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.7px;
+}
+
+.brand small {
+  display: block;
+  font-size: 8px;
+  letter-spacing: 3px;
+  color: #8B9BB5;
+  font-weight: 500;
+}
+
+.hero {
+  padding: 110px 0 95px;
+  text-align: center;
+}
+
+.tag {
+  display: inline-block;
+  border: 1px solid #234B83;
+  color: #68B9FF;
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 12px;
+  margin-bottom: 28px;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 66px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  margin-bottom: 22px;
+}
+
+.hero h1 span {
+  background: linear-gradient(90deg, #40BCFF, #596BFF);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+  color: #A6B1C4;
+  font-size: 17px;
+}
+
+section {
+  padding: 65px 0;
+}
+
+.section-title {
+  font-size: 29px;
+  margin-bottom: 22px;
+  letter-spacing: -0.7px;
+}
+
+.section-text {
+  color: #A6B1C4;
+  max-width: 780px;
+  font-size: 16px;
+}
+
+.highlight {
+  color: #65B9FF;
+}
+
+.story {
+  background: #0D1320;
+  border-top: 1px solid #1D293D;
+  border-bottom: 1px solid #1D293D;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 17px;
+  margin-top: 32px;
+}
+
+.card {
+  background: #101827;
+  border: 1px solid #263247;
+  border-radius: 13px;
+  padding: 25px;
+}
+
+.card h3 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #A6B1C4;
+  font-size: 14px;
+}
+
+.card .status {
+  display: inline-block;
+  color: #69B9FF;
+  font-size: 11px;
+  margin-top: 18px;
+  letter-spacing: 1px;
+}
+
+.vision {
+  text-align: center;
+  padding: 90px 0;
+}
+
+.vision p {
+  max-width: 680px;
+  margin: auto;
+  color: #A6B1C4;
+}
+
+footer {
+  border-top: 1px solid #202635;
+  padding: 35px 0;
+  text-align: center;
+  color: #8491A7;
+  font-size: 12px;
+}
+
+footer strong {
+  color: #DDE6F5;
+}
+
+@media(max-width:600px) {
+  .hero {
+    padding: 85px 0 70px;
+  }
+
+  section {
+    padding: 50px 0;
+  }
+
+  .section-title {
+    font-size: 25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <div class="logo">
+        <div class="columns">
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="brand">
+          Systendance
+          <small>SYSTEMA & INOVAÇÃO</small>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="container">
+    <div class="hero">
+
+      <div class="tag">
+        TECNOLOGIA • SISTEMAS • INOVAÇÃO
+      </div>
+
+      <h1>
+        Ideias que se tornam<br>
+        <span>soluções digitais.</span>
+      </h1>
+
+      <p>
+        Somos uma empresa brasileira de tecnologia em construção,
+        com o propósito de desenvolver produtos digitais,
+        sistemas e experiências inovadoras.
+      </p>
+
+    </div>
+  </div>
+
+  <section class="story">
+    <div class="container">
+
+      <h2 class="section-title">Nossa história</h2>
+
+      <div class="section-text">
+
+        <p>
+          Sou um jovem empreendedor brasileiro que, ao observar
+          histórias de sucesso no mercado tecnológico, comecei
+          a enxergar oportunidades além do que já existe.
+        </p>
+
+        <br>
+
+        <p>
+          Empresas como Meta, ByteDance e Kuaishou demonstram
+          como ideias, visão de longo prazo e capacidade de
+          execução podem dar origem a grandes ecossistemas
+          tecnológicos.
+        </p>
+
+        <br>
+
+        <p>
+          Essas histórias despertaram uma reflexão:
+          grandes empresas não precisam começar gigantes.
+          Podem começar com uma ideia, um projeto inicial,
+          testes, aprendizado e evolução constante.
+        </p>
+
+        <br>
+
+        <p>
+          Foi com essa mentalidade que nasceu a
+          <strong class="highlight">
+            Systendance — Sistema & Inovação
+          </strong>,
+          uma iniciativa brasileira criada na Bahia,
+          com o objetivo de desenvolver soluções digitais
+          e construir produtos tecnológicos.
+        </p>
+
+        <br>
+
+        <p>
+          Nossa visão é construir uma empresa capaz de
+          desenvolver produtos próprios, identificar
+          oportunidades e transformar ideias em soluções
+          que tenham utilidade na vida das pessoas e nos negócios.
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+
+      <h2 class="section-title">Nosso principal produto</h2>
+
+      <p class="section-text">
+        A Systendance é a empresa responsável pelo desenvolvimento
+        e proprietária do Koneat, um dos principais projetos
+        do seu ecossistema tecnológico.
+      </p>
+
+      <div class="cards">
+
+        <div class="card">
+
+          <h3>Koneat</h3>
+
+          <p>
+            Uma rede social moderna, com proposta própria,
+            que reúne experiências de interação e compartilhamento
+            de conteúdo inspiradas no universo das redes sociais.
+          </p>
+
+          <span class="status">
+            PROJETO EM DESENVOLVIMENTO
+          </span>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="story">
+    <div class="container vision">
+
+      <h2 class="section-title">
+        Construindo o futuro,
+        <span class="highlight">um projeto de cada vez.</span>
+      </h2>
+
+      <p>
+        Acreditamos que a inovação começa com iniciativa,
+        evolui com conhecimento e ganha força através
+        da execução.
+
+        <br><br>
+
+        Estamos no início de uma jornada.
+        Nosso compromisso é aprender, desenvolver,
+        testar e evoluir continuamente.
+      </p>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+
+    <strong>SYSTENDANCE</strong>
+
+    <p>Sistema & Inovação</p>
+
+    <br>
+
+    <p>Brasil • Bahia</p>
+
+    <br>
+
+    <p>© 2027 Systendance. Todos os direitos reservados.</p>
+
+  </div>
+</footer>
+
+</body>
+</html>
